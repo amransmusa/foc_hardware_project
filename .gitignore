@@ -1,0 +1,9 @@
+﻿# Altium generated
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+
+# OS/editor
+Thumbs.db
+.DS_Store
