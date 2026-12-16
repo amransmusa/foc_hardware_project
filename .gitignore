@@ -4,6 +4,13 @@ __Previews/
 Project Logs*/
 Project Outputs*/
 
+# KiCad local/generated
+*.kicad_prl
+.history/
+*-backups/
+fp-info-cache
+gerber*/
+
 # OS/editor
 Thumbs.db
 .DS_Store
